@@ -1,0 +1,18 @@
+/* Set height and font for the whole page */
+body, html {
+  height: 100%;
+  font-family: "Inconsolata", sans-serif;
+}
+
+/* Background Image / Parallax Effect */
+.bgimg {
+  background-position: center;
+  background-size: cover;
+  background-image: url("https://www.w3schools.com/w3images/coffeehouse.jpg");
+  min-height: 75%;
+}
+
+/* Hide the Drink menu by default */
+.menu {
+  display: none;
+}
